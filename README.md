@@ -4,13 +4,13 @@ Personal Claude Code custom skills (slash commands).
 
 ## Installation
 
-Copy any skill file from `commands/` into `~/.claude/commands/`:
+Copy any skill directory from `skills/` into `~/.claude/skills/`:
 
 ```bash
-cp commands/<skill-name>.md ~/.claude/commands/
+cp -r skills/<skill-name> ~/.claude/skills/
 ```
 
-Then restart Claude Code or open `/hooks` to reload.
+Then open a new Claude Code session — skills are picked up automatically.
 
 ## Skills
 
