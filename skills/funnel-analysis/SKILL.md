@@ -1,6 +1,6 @@
 ---
-name: funnel
-description: Refresh Emily's venture pipeline funnel from Google Calendar and report it. Use when the user says /funnel, "refresh my funnel", "update my pipeline funnel", "rerun the funnel analysis", or asks for current funnel stats/conversion rates. Also handles ingesting her manual edits from the workbook ("ingest my funnel edits", "I made edits in the spreadsheet").
+name: funnel-analysis
+description: Refresh Emily's venture pipeline funnel from Google Calendar and report it. Use when the user says /funnel-analysis or /funnel, "refresh my funnel", "update my pipeline funnel", "rerun the funnel analysis", or asks for current funnel stats/conversion rates. Also handles ingesting her manual edits from the workbook ("ingest my funnel edits", "I made edits in the spreadsheet").
 ---
 
 # Pipeline Funnel Refresh
