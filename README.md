@@ -13,6 +13,15 @@ cp -r skills/<skill-name> ~/.claude/skills/
 Then open a new Claude Code session — skills are picked up automatically.
 
 ## Skills
+### `/funnel`
+
+Refreshes Emily's venture pipeline funnel from Google Calendar (trailing 36 months)
+and reports stage counts, conversion rates, and new items needing review. Runs the
+codified pipeline at `~/Desktop/projects/pipeline-funnel-analysis` (`refresh.py`),
+regenerates the interactive `funnel.html` + editable workbook, and knows the
+workbook edit → `ingest_edits.py` correction loop. Triggers on `/funnel`,
+"refresh my funnel", "rerun the funnel analysis".
+
 
 ### `/docsend`
 
